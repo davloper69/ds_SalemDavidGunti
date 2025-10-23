@@ -93,17 +93,6 @@ This project analyzes **211,218 trades** from **32 professional traders** on Hyp
 3. Run all cells sequentially to reproduce analysis and visualizations  
 4. Outputs will be saved in the `outputs/` folder  
 
----
-
-## 📎 References & Data Sources
-
-- Hyperliquid Trading Dataset (internal dataset)  
-- Bitcoin Fear & Greed Index: [Source URL]  
-- Analysis code: [GitHub Repository Link]  
-- Google Colab Notebook: [Colab Link]  
-
----
-
 ## 📬 Contact
 
 **Candidate:** Salem David Gunti  
