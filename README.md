@@ -107,8 +107,9 @@ This project analyzes **211,218 trades** from **32 professional traders** on Hyp
 ## 📬 Contact
 
 **Candidate:** Salem David Gunti  
-**Email:** your.email@example.com  
-**GitHub:** [https://github.com/SalemDavidGunti](https://github.com/SalemDavidGunti)  
-**LinkedIn:** [Your LinkedIn URL]  
+**Email:** guntisalemdavid@gmail 
+**GitHub:** [https://github.com/davloper69](https://github.com/davloper69)  
+**LinkedIn:** [(https://www.linkedin.com/in/salem-david-gunti-6b412325b/)]  
 
 ---
+
